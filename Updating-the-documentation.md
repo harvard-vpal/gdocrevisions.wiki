@@ -2,6 +2,10 @@ The documentation website at https://harvard-vpal.github.io/gdocrevisions/docs i
 
 Steps to update documentation:
 
+Make edits as needed to files in `/docs/_source`:
+* conf.py (e.g. version/release)
+* `gdocrevisions.rst`, `index.rst` for doc tree structure
+
 Ensure Sphinx is installed (`pip install sphinx`)
 
 Build docs:
