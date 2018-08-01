@@ -16,6 +16,7 @@ cd docs
 # build docs
 make .
 ```
+Lazy version from repo root: `pushd docs; make .; popd`
 
 Preview changes in generated html (`/docs/docs/index.html`)
 
