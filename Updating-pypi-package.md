@@ -15,3 +15,5 @@ twine upload --repository testpypi dist/*
 twine upload dist/*
 
 ```
+
+Full tutorial: https://packaging.python.org/tutorials/packaging-projects/
