@@ -16,3 +16,6 @@ cd docs
 # build docs
 make .
 ```
+
+Preview changes in generated html (`/docs/docs/index.html`)
+
