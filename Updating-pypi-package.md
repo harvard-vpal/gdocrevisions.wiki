@@ -11,6 +11,9 @@ python setup.py sdist bdist_wheel
 # upload to test
 twine upload --repository testpypi dist/*
 
+# may want to test out download/setup from testpypi first:
+# pip install --index-url https://test.pypi.org/simple --extra-index-url https://pypi.org/simple gdocrevisions
+
 # upload to pypi
 twine upload dist/*
 
