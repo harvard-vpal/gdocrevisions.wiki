@@ -16,6 +16,15 @@ CREDENTIAL_FILE = 'project-xxx.json'
 SCOPE = ['https://www.googleapis.com/auth/drive.readonly']
 
 credentials = service_account.Credentials.from_service_account_file(CREDENTIAL_FILE, scopes=SCOPE)
+
+gdoc = GoogleDoc(...)
+```
+
+Now you can use the credentials object with gdocrevisions:
+```
+from gdocrevisions import GoogleDoc
+
+GoogleDoc(FILE_ID, credentials)
 ```
 
 # oauth2
@@ -38,6 +47,12 @@ flow = InstalledAppFlow.from_client_secrets_file(
     CREDENTIAL_FILE,
     scopes=SCOPE)
 credentials = flow.run_local_server(port=5555)
+```
+Now you can use the credentials object with gdocrevisions:
+```
+from gdocrevisions import GoogleDoc
+
+GoogleDoc(FILE_ID, credentials)
 ```
 
 # Other Resources
