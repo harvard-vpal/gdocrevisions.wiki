@@ -1,6 +1,7 @@
 Examples for getting google credentials:
 
 # Service account
+With service account authentication:
 * Google Doc must be shared with the service account email
 * No additional authentication step needed on code execution
 
@@ -12,7 +13,11 @@ Select options:
 * service account: App engine default service account (or custom service account if you have created one)
 * Key type = JSON
 
-Creates and downloads a credential file with name format `project-xxx.json`
+Creates and downloads a credential file with name format `project-xxx.json`.
+
+## Identify the client email and sha
+* Open the credential file and identify the client email (value of `client_email`; will typically end with `...@appspot.gserviceaccount.com` or `...@iam.gserviceaccount.com`).
+* Share the Google Doc with the client email.
 
 ## Creating credential object in python
 Requirements:
