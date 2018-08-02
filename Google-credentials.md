@@ -5,7 +5,12 @@ Examples for getting google credentials:
 * No additional authentication step needed on code execution
 
 ## Creating credential in google cloud console
-TODO
+
+https://console.cloud.google.com/apis/credentials -> Create credentials -> Service account key
+Select options: 
+* service account: App engine default service account (or custom service account if you have created one)
+* Key type = JSON
+Creates and downloads a credential file with name format `project-xxx.json`
 
 ## Creating credential object in python
 Requirements:
@@ -34,7 +39,11 @@ GoogleDoc(FILE_ID, credentials)
 * Authentication flow occurs on code execution - choose the google account that has access to the document.
 
 ### Creating credential in console
-TODO
+https://console.cloud.google.com/apis/credentials -> Create credentials -> Oauthclient ID
+Select options:
+* Application type = Other
+* Name = whatever you want
+Creates and downloads credential file with name format `client_secret_xxx-xxx.apps.googleusercontent.com.json`
 
 ## Creating credential object in python
 
