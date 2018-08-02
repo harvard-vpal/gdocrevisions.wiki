@@ -13,7 +13,7 @@ Requirements:
 from google.oauth2 import service_account
 
 CREDENTIAL_FILE = 'project-xxx.json'
-SCOPE = ['https://www.googleapis.com/auth/drive']
+SCOPE = ['https://www.googleapis.com/auth/drive.readonly']
 
 service_account.Credentials.from_service_account_file(CREDENTIAL_FILE, scopes=SCOPE)
 ```
@@ -31,7 +31,7 @@ Requirements:
 ```
 from google_auth_oauthlib.flow import InstalledAppFlow
 
-SCOPE = ['https://www.googleapis.com/auth/drive']
+SCOPE = ['https://www.googleapis.com/auth/drive.readonly']
 CREDENTIAL_FILE = 'client_secret_xxx-xxx.apps.googleusercontent.com.json'
 
 flow = InstalledAppFlow.from_client_secrets_file(
