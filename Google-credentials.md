@@ -7,6 +7,7 @@ Examples for getting google credentials:
 ## Creating credential in google cloud console
 
 https://console.cloud.google.com/apis/credentials -> Create credentials -> Service account key
+
 Select options: 
 * service account: App engine default service account (or custom service account if you have created one)
 * Key type = JSON
@@ -40,6 +41,7 @@ GoogleDoc(FILE_ID, credentials)
 
 ### Creating credential in console
 https://console.cloud.google.com/apis/credentials -> Create credentials -> Oauthclient ID
+
 Select options:
 * Application type = Other
 * Name = whatever you want
