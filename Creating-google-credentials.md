@@ -12,6 +12,8 @@ Requirements:
 ```
 from google.oauth2 import service_account
 
+CREDENTIAL_FILE = 'project-xxx.json'
+SCOPE = ['https://www.googleapis.com/auth/drive']
 service_account.Credentials.from_service_account_file(credential_file, scopes=scopes)
 ```
 
