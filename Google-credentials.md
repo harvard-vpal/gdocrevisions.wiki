@@ -1,4 +1,4 @@
-Examples for getting google credentials:
+Examples for generating google credentials for use with gdocrevisions:
 
 # Service account
 With service account authentication:
@@ -49,7 +49,7 @@ GoogleDoc(FILE_ID, credentials)
 https://console.cloud.google.com/apis/credentials -> Create credentials -> Oauthclient ID
 
 Select options:
-* Application type = Other
+* Application type = **Other**
 * Name = whatever you want
 Creates and downloads credential file with name format `client_secret_xxx-xxx.apps.googleusercontent.com.json`
 
