@@ -15,7 +15,7 @@ Select options:
 
 Creates and downloads a credential file with name format `project-xxx.json`.
 
-## Identify the client email and sha
+## Identify the client email and share google doc with the service account
 * Open the credential file and identify the client email (value of `client_email`; will typically end with `...@appspot.gserviceaccount.com` or `...@iam.gserviceaccount.com`).
 * Share the Google Doc with the client email.
 
