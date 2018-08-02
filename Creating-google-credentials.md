@@ -1,6 +1,26 @@
 Examples for getting google credentials:
 
-## oauth2
+# Service account
+
+## Creating credential in google cloud console
+TODO
+
+## Creating credential object in python
+Requirements:
+* google-auth (pip install google-auth)
+
+```
+from google.oauth2 import service_account
+
+service_account.Credentials.from_service_account_file(credential_file, scopes=scopes)
+```
+
+# oauth2
+
+### Creating credential in console
+TODO
+
+## Creating credential object in python
 
 Requirements:
 * google-auth-oauthlib (pip install google-auth-oauthlib)
@@ -16,3 +36,6 @@ flow = InstalledAppFlow.from_client_secrets_file(
     scopes=SCOPE)
 credentials = flow.run_local_server(port=5555)
 ```
+
+# Other Resources
+* https://gist.github.com/kunanit/de44ee056bfcad75214a62004806848e
