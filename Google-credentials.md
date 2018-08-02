@@ -1,6 +1,8 @@
 Examples for getting google credentials:
 
 # Service account
+* Google Doc must be shared with the service account email
+* No additional authentication step needed on code execution
 
 ## Creating credential in google cloud console
 TODO
@@ -28,6 +30,8 @@ GoogleDoc(FILE_ID, credentials)
 ```
 
 # oauth2
+
+* Authentication flow occurs on code execution - choose the google account that has access to the document.
 
 ### Creating credential in console
 TODO
