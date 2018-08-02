@@ -11,6 +11,7 @@ https://console.cloud.google.com/apis/credentials -> Create credentials -> Servi
 Select options: 
 * service account: App engine default service account (or custom service account if you have created one)
 * Key type = JSON
+
 Creates and downloads a credential file with name format `project-xxx.json`
 
 ## Creating credential object in python
